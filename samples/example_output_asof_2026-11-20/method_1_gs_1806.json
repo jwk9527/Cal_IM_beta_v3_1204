@@ -1,0 +1,239 @@
+{
+  "method_id": "Method_1_GS_1806",
+  "names": [
+    {
+      "canonical_id": "000001.SZ",
+      "market": "CN",
+      "exchange_region": "China",
+      "trading_currency": "CNY",
+      "residual_side": "short",
+      "net_signed_shares": -2000.0,
+      "abs_net_shares": 2000.0,
+      "used_as_of": "2026-11-20",
+      "close": 12.22,
+      "market_value": 24440.0,
+      "adv60": 118843121.81666666,
+      "l_days": 1.6828908307249786e-05,
+      "s_lq_days60": 1.6828908307249786e-05,
+      "market_class": "NewMarket",
+      "market_label": "A-share",
+      "mdr_rate": 0.35,
+      "mdr_amount": 8554.0,
+      "lr_lt_1": 0.0,
+      "lr_lt_5": 0.0,
+      "lr_lt_10": null,
+      "lr_lt_30": 0.0,
+      "lr_gt_30": 0.0,
+      "lr_ttl": 0.0,
+      "im": 8554.0,
+      "im_pct_of_mv": 0.35,
+      "status": "ok",
+      "error": null,
+      "notes": []
+    },
+    {
+      "canonical_id": "600519.SH",
+      "market": "CN",
+      "exchange_region": "China",
+      "trading_currency": "CNY",
+      "residual_side": "long",
+      "net_signed_shares": 100.0,
+      "abs_net_shares": 100.0,
+      "used_as_of": "2026-11-20",
+      "close": 1485.75,
+      "market_value": 148575.0,
+      "adv60": 3489809.65,
+      "l_days": 2.8654858009232684e-05,
+      "s_lq_days60": 2.8654858009232684e-05,
+      "market_class": "NewMarket",
+      "market_label": "A-share",
+      "mdr_rate": 0.35,
+      "mdr_amount": 52001.25,
+      "lr_lt_1": 0.0,
+      "lr_lt_5": 0.0,
+      "lr_lt_10": null,
+      "lr_lt_30": 0.0,
+      "lr_gt_30": 0.0,
+      "lr_ttl": 0.0,
+      "im": 52001.25,
+      "im_pct_of_mv": 0.35,
+      "status": "ok",
+      "error": null,
+      "notes": []
+    },
+    {
+      "canonical_id": "00700.HK",
+      "market": "HK",
+      "exchange_region": "Hong Kong",
+      "trading_currency": "HKD",
+      "residual_side": "short",
+      "net_signed_shares": -500.0,
+      "abs_net_shares": 500.0,
+      "used_as_of": "2026-11-20",
+      "close": 344.0,
+      "market_value": 172000.0,
+      "adv60": 23012986.9,
+      "l_days": 2.172686240915559e-05,
+      "s_lq_days60": 2.172686240915559e-05,
+      "market_class": "CoreMarket",
+      "market_label": "HK",
+      "mdr_rate": 0.3,
+      "mdr_amount": 51600.0,
+      "lr_lt_1": 0.0,
+      "lr_lt_5": null,
+      "lr_lt_10": 0.0,
+      "lr_lt_30": 0.0,
+      "lr_gt_30": 0.0,
+      "lr_ttl": 0.0,
+      "im": 51600.0,
+      "im_pct_of_mv": 0.3,
+      "status": "ok",
+      "error": null,
+      "notes": []
+    },
+    {
+      "canonical_id": "AAPL.US",
+      "market": "US",
+      "exchange_region": "United States",
+      "trading_currency": "USD",
+      "residual_side": "long",
+      "net_signed_shares": 800.0,
+      "abs_net_shares": 800.0,
+      "used_as_of": "2026-11-20",
+      "close": 342.56,
+      "market_value": 274048.0,
+      "adv60": 43721717.833333336,
+      "l_days": 1.829754272349477e-05,
+      "s_lq_days60": 1.829754272349477e-05,
+      "market_class": "CoreMarket",
+      "market_label": "USA",
+      "mdr_rate": 0.25,
+      "mdr_amount": 68512.0,
+      "lr_lt_1": 0.0,
+      "lr_lt_5": null,
+      "lr_lt_10": 0.0,
+      "lr_lt_30": 0.0,
+      "lr_gt_30": 0.0,
+      "lr_ttl": 0.0,
+      "im": 68512.0,
+      "im_pct_of_mv": 0.25,
+      "status": "ok",
+      "error": null,
+      "notes": []
+    }
+  ],
+  "by_currency": {
+    "CNY": {
+      "trading_currency": "CNY",
+      "n_names": 2,
+      "n_ok": 2,
+      "n_error": 0,
+      "market_value_total": 173015.0,
+      "mdr_total": 60555.25,
+      "lr_ttl_total": 0.0,
+      "im_total": 60555.25,
+      "notes": []
+    },
+    "HKD": {
+      "trading_currency": "HKD",
+      "n_names": 1,
+      "n_ok": 1,
+      "n_error": 0,
+      "market_value_total": 172000.0,
+      "mdr_total": 51600.0,
+      "lr_ttl_total": 0.0,
+      "im_total": 51600.0,
+      "notes": []
+    },
+    "USD": {
+      "trading_currency": "USD",
+      "n_names": 1,
+      "n_ok": 1,
+      "n_error": 0,
+      "market_value_total": 274048.0,
+      "mdr_total": 68512.0,
+      "lr_ttl_total": 0.0,
+      "im_total": 68512.0,
+      "notes": []
+    }
+  },
+  "mixed_currency": true,
+  "currencies": [
+    "CNY",
+    "HKD",
+    "USD"
+  ],
+  "parameters": {
+    "method_id": "Method_1_GS_1806",
+    "method_title": "Method_1_GS_1806 (MDR + Liquidity Requirement)",
+    "rule_spec": "M1.md",
+    "rule_spec_path": "/workspace/Calc_IM_beta_v1/rules/Method_1_GS_1806/M1.md",
+    "l_days_adv_convention": "L_days = |net shares| / step-1 ADV60, and equals S_Lq_Days60. ADV60 skips NaN days then averages (same valid-day rule as get_portfolio). M1.md's 'missing days assumed 0' convention is not used.",
+    "im_definition": "Default_Margin_Req = MDR × Market_Value + LiquidityReq, where Market_Value = |net signed shares| × used-as-of unadjusted close in the listing trading currency. MDR is not applied to portfolio-level LMV/SMV/GMV/NMV aggregates.",
+    "netting_rule": "Lots of the same underlying are netted first; one IM is computed on the residual. The MDR rate follows the residual side (long vs short). Q for L_days and Market_Value is the absolute net share quantity.",
+    "currency_rule": "Each name's IM is reported in its listing trading currency. Same-currency names may be summed. No FX conversion; no cross-currency total.",
+    "markets": {
+      "US": {
+        "label": "USA",
+        "market_class": "CoreMarket",
+        "long_mdr": 0.25,
+        "short_mdr": 0.2
+      },
+      "HK": {
+        "label": "HK",
+        "market_class": "CoreMarket",
+        "long_mdr": 0.3,
+        "short_mdr": 0.3
+      },
+      "CN": {
+        "label": "A-share",
+        "market_class": "NewMarket",
+        "long_mdr": 0.35,
+        "short_mdr": 0.35
+      }
+    },
+    "schedules": {
+      "CoreMarket": {
+        "market_class": "CoreMarket",
+        "LR_<1": 0.0,
+        "LR_<10": {
+          "rate": 0.03,
+          "cap_days": 10,
+          "form": "Abs(MV) × [rate × √max(min(L_days, cap)−1, 0) × (min(cap, L_days)−1) / L_days]"
+        },
+        "LR_<30": {
+          "rate": 0.3,
+          "lo_days": 10,
+          "hi_days": 30,
+          "form": "Abs(MV) × [rate × (min(L_days, hi)−min(L_days, lo)) / L_days]"
+        },
+        "LR_>30": {
+          "rate": 1.0,
+          "lo_days": 30,
+          "form": "Abs(MV) × [rate × (L_days−min(L_days, lo)) / L_days]"
+        }
+      },
+      "NewMarket": {
+        "market_class": "NewMarket",
+        "LR_<1": 0.0,
+        "LR_<5": {
+          "rate": 0.06,
+          "cap_days": 5,
+          "form": "Abs(MV) × [rate × √max(min(L_days, cap)−1, 0) × (min(cap, L_days)−1) / L_days]"
+        },
+        "LR_<30": {
+          "rate": 0.3,
+          "lo_days": 5,
+          "hi_days": 30,
+          "form": "Abs(MV) × [rate × (min(L_days, hi)−min(L_days, lo)) / L_days]"
+        },
+        "LR_>30": {
+          "rate": 1.0,
+          "lo_days": 30,
+          "form": "Abs(MV) × [rate × (L_days−min(L_days, lo)) / L_days]"
+        }
+      }
+    }
+  },
+  "cross_currency_note": "Method_1_GS_1806 does not convert currencies. Each name's IM is in its listing trading currency; same-currency contributions may be summed. A cross-currency portfolio IM is not computed."
+}

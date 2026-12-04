@@ -1,0 +1,6 @@
+ticker,quantity,side,market,industrial
+AAPL,1000,long,US,Tech
+AAPL,200,short,US,Tech
+00700.HK,500,short,HK,
+600519.SH,100,long,CN,白酒
+000001.SZ,2000,short,CN,银行

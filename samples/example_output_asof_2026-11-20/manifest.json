@@ -1,0 +1,21 @@
+{
+  "saved_at": "2026-12-03T14:10:04.998078+08:00",
+  "timezone": "Asia/Shanghai",
+  "requested_as_of": "2026-11-20",
+  "currencies": [
+    "CNY",
+    "HKD",
+    "USD"
+  ],
+  "n_lots": 5,
+  "n_underlyings": 4,
+  "step1_snapshot": "step1_snapshot.json",
+  "method_1_gs_1806": "method_1_gs_1806.json",
+  "excel": "im_output.xlsx",
+  "files": [
+    "im_output.xlsx",
+    "manifest.json",
+    "method_1_gs_1806.json",
+    "step1_snapshot.json"
+  ]
+}
